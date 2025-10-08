@@ -1,0 +1,150 @@
+footer {
+  background-color: #1a1a1a;
+  padding: 50px 0 20px;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.footer-section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-section h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 2px;
+  background-color: #e50914;
+}
+
+.upcoming-movies {
+  list-style: none;
+}
+
+.upcoming-movies li {
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.upcoming-movies li:hover {
+  color: #e50914;
+  cursor: pointer;
+}
+
+.additional-pages {
+  list-style: none;
+}
+
+.additional-pages li {
+  margin-bottom: 12px;
+  color: #b0b0b0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.additional-pages li:hover {
+  color: #e50914;
+  cursor: pointer;
+}
+
+.additional-pages i {
+  margin-right: 10px;
+  font-size: 0.9rem;
+}
+
+.movie-world {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.movie-world-links {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.movie-world-links li {
+  display: inline-block;
+  margin-right: 15px;
+  margin-bottom: 10px;
+}
+
+.movie-world-links a {
+  color: #b0b0b0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.movie-world-links a:hover {
+  color: #e50914;
+}
+
+.copyright {
+  color: #777;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  border-top: 1px solid #2a2a2a;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.text-align-left {
+  text-align: left !important;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #2a2a2a;
+  border-radius: 50%;
+  color: #b0b0b0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #e50914;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .movie-world {
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
